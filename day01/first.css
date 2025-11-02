@@ -1,0 +1,23 @@
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+#head{
+    position: fixed;
+}
+#space{
+    background-color: red;
+    width: 100vw;
+    
+}
+#logo{
+    width: 80px;
+    height: 40px;
+    margin-left: 28px;
+}
+#navigation{
+    background-color: aliceblue;
+    width: 100vw;
+    height: 80px;
+}
